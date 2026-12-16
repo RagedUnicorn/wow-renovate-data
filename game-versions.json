@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T00:01:39.652Z",
+  "lastUpdated": "2026-12-16T12:00:38.202Z",
   "releases": [
     {
       "version": "17542",
@@ -814,6 +814,11 @@
     {
       "version": "14282",
       "originalVersion": "3.80.0",
+      "variant": "unknown"
+    },
+    {
+      "version": "17629",
+      "originalVersion": "1.60.2",
       "variant": "unknown"
     },
     {
